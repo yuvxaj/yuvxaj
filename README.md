@@ -7,11 +7,11 @@
 
 Hey! I'm **Yuvraj Singh Dodiya**, a Computer Science student and developer interested in building practical software and understanding how technology works.
 
-- 🎓 Pursuing Computer Science and Engineering
-- 💻 Strengthening programming and problem-solving fundamentals
-- 🌱 Currently focused on C++, Data Structures & Algorithms, and web development
-- 🚀 Interested in full-stack development, backend systems, and AI
-- ⚡ I believe in learning by building, breaking, and improving
+-  Pursuing Computer Science and Engineering
+-  Strengthening programming and problem-solving fundamentals
+-  Currently focused on C++, Data Structures & Algorithms, and web development
+-  Interested in full-stack development, backend systems, and AI
+-  I believe in learning by building, breaking, and improving
 
 ## 🧰 Tech Stack
 
