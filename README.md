@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./profile.svg" width="100%" alt="Profile Banner" />
+</p>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:05070D,55:073642,100:00E5FF&text=YUVRAJ%20SINGH%20DODIYA&fontColor=E8FEFF&fontSize=38&fontAlignY=38&desc=COMPUTER%20SCIENCE%20STUDENT%20%7C%20DEVELOPER&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="Yuvraj profile banner"/>
