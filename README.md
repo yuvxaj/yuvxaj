@@ -68,7 +68,4 @@ An AI evaluation project exploring how AI models handle false data and checking 
 </div>
 
 ---
-
-<div align="center">
-
 </div>
