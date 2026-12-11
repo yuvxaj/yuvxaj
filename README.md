@@ -1,8 +1,3 @@
-<p align="center">
-  
-</p>
-<div align="center">
-
 
 <div align="center">
   <img src="./assets/developer-snapshot.svg" width="100%" alt="Animated developer snapshot for Yuvraj Singh Dodiya"/>
@@ -20,7 +15,7 @@ Hey! I'm **Yuvraj Singh Dodiya**, a Computer Science student and developer inter
 
 ## 🧰 Tech Stack
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,js,ts,python,react,nodejs,html,css,postgres,git,github,vscode&theme=dark" alt="Technology icons"/>
 </p>
 
@@ -38,12 +33,15 @@ Hey! I'm **Yuvraj Singh Dodiya**, a Computer Science student and developer inter
 ## 🚀 Featured Projects
 
 ### ⚽ UVCL
+
 A football-focused web platform for UEFA Champions League season 2024-2025 inspired by modern live-score and football news experiences.
 
 ### 🤖 VerityBrand
+
 An AI evaluation project exploring how AI models handle false data and checking if content is made with the help of AI.
 
 ### ⚽ FootyUV
+
 A football-focused web platform inspired by modern live-score and football news experiences.
 
 ## 📊 GitHub Activity
@@ -66,6 +64,5 @@ A football-focused web platform inspired by modern live-score and football news 
     <img src="https://raw.githubusercontent.com/yuvxaj/Yuvraj/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
   </picture>
 </div>
-<div align="center">
+
 ---
-</div>
