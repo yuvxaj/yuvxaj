@@ -22,9 +22,8 @@
 <rect x="0" y="40" width="1000" height="2" fill="#00E5FF" opacity=".18"><animate attributeName="y" from="40" to="360" dur="6s" repeatCount="indefinite"/></rect>
 <g font-size="14">
 <text x="34" y="76"><tspan class="label">Name:</tspan><tspan class="value"> YUVRAJ SINGH DODIYA</tspan></text>
-<text x="34" y="104"><tspan class="label">Role:</tspan><tspan fill="#A5F3FC"> Computer Science Student &amp; AI/ML Developer</tspan></text>
-<text x="34" y="132"><tspan class="label">Field:</tspan><tspan class="value"> Computer Science &amp; Engineering</tspan></text>
-<text x="34" y="132"><tspan class="label">Field:</tspan><tspan class="value"> College &amp; SKIT Jaipur</tspan></text>
+<text x="34" y="104"><tspan class="label">College:</tspan><tspan fill="#A5F3FC"> SKIT Jaipur</tspan></text>
+<text x="34" y="132"><tspan class="label">Role:</tspan><tspan class="value"> Computer Science Student &amp; AI/ML Developer</tspan></text>
 <text x="34" y="160"><tspan class="label">Location:</tspan><tspan class="value"> Jaipur, Rajasthan, India</tspan></text>
 <text x="34" y="188" class="label">Core Interests:</text>
 </g>
