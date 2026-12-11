@@ -20,7 +20,7 @@ Hey! I'm **Yuvraj Singh Dodiya**, a Computer Science student and developer inter
 
 ## 🧰 Tech Stack
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=cpp,js,ts,python,react,nodejs,html,css,postgres,git,github,vscode&theme=dark" alt="Technology icons"/>
 </p>
 
