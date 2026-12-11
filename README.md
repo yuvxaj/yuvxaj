@@ -40,11 +40,11 @@ Hey! I'm **Yuvraj Singh Dodiya**, a Computer Science student and developer inter
 ### ⚽ UVCL
 A football-focused web platform for UEFA Champions League season 2024-2025 inspired by modern live-score and football news experiences.
 
-### ⚽ FootyUV
-A football-focused web platform inspired by modern live-score and football news experiences.
-
 ### 🤖 VerityBrand
 An AI evaluation project exploring how AI models handle false data and checking if content is made with the help of AI.
+
+### ⚽ FootyUV
+A football-focused web platform inspired by modern live-score and football news experiences.
 
 ## 📊 GitHub Activity
 
@@ -66,6 +66,6 @@ An AI evaluation project exploring how AI models handle false data and checking 
     <img src="https://raw.githubusercontent.com/yuvxaj/Yuvraj/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
   </picture>
 </div>
-
+<div align="center">
 ---
 </div>
