@@ -3,18 +3,6 @@
 </p>
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:05070D,55:073642,100:00E5FF&text=YUVRAJ%20SINGH%20DODIYA&fontColor=E8FEFF&fontSize=38&fontAlignY=38&desc=COMPUTER%20SCIENCE%20STUDENT%20%7C%20DEVELOPER&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="Yuvraj profile banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student+%26+Developer;Building+projects+that+solve+real+problems;Learning+%7C+Building+%7C+Improving" alt="Animated introduction"/>
-
-<a href="https://github.com/yuvxaj"><img src="https://img.shields.io/github/followers/yuvxaj?style=for-the-badge&logo=github&label=FOLLOWERS&color=00B8C4&labelColor=080D12" alt="GitHub followers"/></a>
-<a href="https://github.com/yuvxaj?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-00E5FF?style=for-the-badge&logo=github&labelColor=080D12" alt="Repositories"/></a>
-
-</div>
-
----
-
-## 👨‍💻 Developer Snapshot
 
 <div align="center">
   <img src="./assets/developer-snapshot.svg" width="100%" alt="Animated developer snapshot for Yuvraj Singh Dodiya"/>
@@ -35,8 +23,6 @@ Hey! I'm **Yuvraj Singh Dodiya**, a Computer Science student and developer inter
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,js,ts,python,react,nodejs,html,css,postgres,git,github,vscode&theme=dark" alt="Technology icons"/>
 </p>
-
-> Remove any technology you do not actively use or are currently learning.
 
 ## 🧩 Core Expertise & Learning
 
@@ -59,16 +45,6 @@ A football-focused web platform inspired by modern live-score and football news 
 
 ### 🤖 VerityBrand
 An AI evaluation project exploring how AI models handle false data and checking if content is made with the help of AI.
-
-<p align="center"><a href="https://github.com/yuvxaj?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%20Repositories-00E5FF?style=for-the-badge&logo=github&labelColor=080D12" alt="Explore repositories"/></a></p>
-
-## 🎯 Current Focus
-
-- C++ and Data Structures & Algorithms
-- Building full-stack applications
-- Learning backend engineering
-- Exploring AI and real-world data evaluation
-- Improving software engineering fundamentals
 
 ## 📊 GitHub Activity
 
@@ -94,9 +70,5 @@ An AI evaluation project exploring how AI models handle false data and checking 
 ---
 
 <div align="center">
-
-### "Build with curiosity. Improve with consistency."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=105&color=0:00E5FF,55:073642,100:05070D" width="100%" alt="Footer"/>
 
 </div>
