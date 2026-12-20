@@ -30,8 +30,6 @@
   <clipPath id="heroClip"><rect x="0" y="0" width="1200" height="250"/></clipPath>
 </defs>
 
-<rect width="1200" height="1900" fill="#0d0f0f"/>
-<rect width="1200" height="1900" fill="url(#pitch)"/>
 <rect width="1200" height="7" fill="url(#redline)"/>
 
 <!-- Header / matchday-inspired masthead -->
