@@ -3,5 +3,5 @@
 </div>
 
 <div align="center">
-  <img src="./assets/profile.svg" width="100%" alt="GitHub profile"/>
+  <img src="./assets/github-profile.svg" width="100%" alt="GitHub profile"/>
 </div>
