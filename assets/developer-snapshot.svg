@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="360" viewBox="0 0 1000 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Developer Snapshot for Yuvraj Singh Dodiya">
 <defs>
- <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#67F7FF"/><stop offset="50%" stop-color="#00E5FF"/><stop offset="100%" stop-color="#087E8B"/></linearGradient>
- <radialGradient id="glow"><stop offset="0%" stop-color="#00E5FF" stop-opacity=".22"/><stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#12313A" stroke-width=".8"/></pattern>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF7777"/><stop offset="50%" stop-color="#E53935"/><stop offset="100%" stop-color="#8B1717"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0%" stop-color="#E53935" stop-opacity=".22"/><stop offset="100%" stop-color="#E53935" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#351719" stroke-width=".8"/></pattern>
  <style>
  text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
- .label{fill:#00E5FF;font-weight:700}.value{fill:#E8FEFF}.muted{fill:#8AA6AA}
+ .label{fill:#F04444;font-weight:700}.value{fill:#F5EDEE}.muted{fill:#A58F91}
  </style>
 </defs>
-<rect width="1000" height="360" rx="16" fill="#05070D"/>
+<rect width="1000" height="360" rx="16" fill="#090607"/>
 <rect width="1000" height="360" rx="16" fill="url(#grid)" opacity=".8"/>
 <circle cx="850" cy="180" r="200" fill="url(#glow)"><animateTransform attributeName="transform" type="translate" values="0 0;-30 20;0 0" dur="14s" repeatCount="indefinite"/></circle>
 <circle cx="150" cy="120" r="160" fill="url(#glow)"><animateTransform attributeName="transform" type="translate" values="0 0;20 -20;0 0" dur="12s" repeatCount="indefinite"/></circle>
-<rect x=".6" y=".6" width="998.8" height="358.8" rx="16" fill="none" stroke="#164E63" stroke-width="1.2"/>
-<path d="M0 16C0 7 7 0 16 0H984C993 0 1000 7 1000 16V40H0Z" fill="#0A1118"/>
-<line x1="0" y1="40" x2="1000" y2="40" stroke="#164E63"/>
-<circle cx="24" cy="20" r="5" fill="#FB7185"/><circle cx="42" cy="20" r="5" fill="#FBBF24"/><circle cx="60" cy="20" r="5" fill="#00E5FF"/>
-<text x="84" y="24" font-size="11" fill="#8AA6AA" letter-spacing="1">Yuvraj / developer-snapshot</text>
-<circle cx="880" cy="20" r="3.5" fill="#00E5FF"><animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/></circle>
-<text x="892" y="24" font-size="10" fill="#00E5FF" font-weight="700" letter-spacing="1.5">BUILDING</text>
-<rect x="0" y="40" width="1000" height="2" fill="#00E5FF" opacity=".18"><animate attributeName="y" from="40" to="360" dur="6s" repeatCount="indefinite"/></rect>
+<rect x=".6" y=".6" width="998.8" height="358.8" rx="16" fill="none" stroke="#642326" stroke-width="1.2"/>
+<path d="M0 16C0 7 7 0 16 0H984C993 0 1000 7 1000 16V40H0Z" fill="#130B0C"/>
+<line x1="0" y1="40" x2="1000" y2="40" stroke="#642326"/>
+<circle cx="24" cy="20" r="5" fill="#FB7185"/><circle cx="42" cy="20" r="5" fill="#FBBF24"/><circle cx="60" cy="20" r="5" fill="#E53935"/>
+<text x="84" y="24" font-size="11" fill="#A58F91" letter-spacing="1">Yuvraj / developer-snapshot</text>
+<circle cx="880" cy="20" r="3.5" fill="#E53935"><animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/></circle>
+<text x="892" y="24" font-size="10" fill="#F04444" font-weight="700" letter-spacing="1.5">BUILDING</text>
+<rect x="0" y="40" width="1000" height="2" fill="#E53935" opacity=".18"><animate attributeName="y" from="40" to="360" dur="6s" repeatCount="indefinite"/></rect>
 <g font-size="14">
 <text x="34" y="76"><tspan class="label">Name:</tspan><tspan class="value"> YUVRAJ SINGH DODIYA</tspan></text>
-<text x="34" y="104"><tspan class="label">College:</tspan><tspan fill="#A5F3FC"> SKIT Jaipur</tspan></text>
+<text x="34" y="104"><tspan class="label">College:</tspan><tspan fill="#F3A0A0"> SKIT Jaipur</tspan></text>
 <text x="34" y="132"><tspan class="label">Role:</tspan><tspan class="value"> Computer Science Student &amp; AI/ML Developer</tspan></text>
 <text x="34" y="160"><tspan class="label">Location:</tspan><tspan class="value"> Jaipur, Rajasthan, India</tspan></text>
 <text x="34" y="188" class="label">Core Interests:</text>
@@ -33,7 +33,7 @@
 <text x="34" y="272"><tspan class="muted"> - </tspan><tspan class="value">Full-Stack Web Development</tspan></text>
 <text x="34" y="300"><tspan class="muted"> - </tspan><tspan class="value">Backend Engineering &amp; AI Evaluation</tspan></text>
 </g>
-<line x1="510" y1="58" x2="510" y2="340" stroke="#164E63" stroke-dasharray="4 4"/>
+<line x1="510" y1="58" x2="510" y2="340" stroke="#642326" stroke-dasharray="4 4"/>
 <text x="540" y="76" font-size="14"><tspan class="label">Current Focus:</tspan></text>
 <g font-size="13">
 <text x="540" y="104"><tspan class="muted"> - </tspan><tspan class="value">C++ &amp; Data Structures / Algorithms</tspan></text>
@@ -43,6 +43,6 @@
 </g>
 <text x="540" y="230" font-size="14" class="label">Projects:</text>
 <text x="540" y="256" font-size="13"><tspan class="muted"> - </tspan><tspan class="value">UVCL · FootyUV · VerityBrand</tspan></text>
-<text x="540" y="296" font-size="14"><tspan class="label">Builder Mode:</tspan><tspan fill="#A5F3FC"> ALWAYS ON</tspan></text>
-<text x="540" y="324" font-size="13"><tspan class="label">Status:</tspan><tspan fill="#A5F3FC"> Learning, Building &amp; Improving</tspan></text>
+<text x="540" y="296" font-size="14"><tspan class="label">Builder Mode:</tspan><tspan fill="#F3A0A0"> ALWAYS ON</tspan></text>
+<text x="540" y="324" font-size="13"><tspan class="label">Status:</tspan><tspan fill="#F3A0A0"> Learning, Building &amp; Improving</tspan></text>
 </svg>
